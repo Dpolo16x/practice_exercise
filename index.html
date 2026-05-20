@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ejercicios JavaScript</title>
+
+  <!-- Google Fonts: Syne (display) + DM Mono (código) + DM Sans (cuerpo) -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet"/>
+
+  <!-- Hoja de estilos externa -->
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+
+  <!-- =============================================
+       ENCABEZADO PRINCIPAL
+  ============================================= -->
+  <header>
+    <h1>Ejercicios JS</h1>
+    <p>Comisiones · Edad de perro · IMC</p>
+  </header>
+
+  <main class="container">
+
+    <!-- =============================================
+         EJERCICIO 1: COMISIÓN POR VENTAS
+    ============================================= -->
+    <article class="card">
+      <div class="card-header">
+        <span class="badge">1</span>
+        <h2>Comisión por ventas</h2>
+      </div>
+      <div class="card-body">
+
+        <!-- Campo: nombre del vendedor -->
+        <div class="field">
+          <label for="vendedor">Nombre del vendedor</label>
+          <input type="text" id="vendedor" placeholder="Ej. María López" />
+        </div>
+
+        <!-- Campo: monto de ventas -->
+        <div class="field">
+          <label for="ventas">Total de ventas ($)</label>
+          <input type="number" id="ventas" placeholder="Ej. 750000" min="0" />
+        </div>
+
+        <!-- Botón que dispara el cálculo -->
+        <button class="btn btn-1" onclick="calcularComision()">Calcular comisión</button>
+
+        <!-- Área donde se muestra el resultado -->
+        <div class="result" id="resultado1"></div>
+
+      </div>
+    </article>
+
+
+    <!-- =============================================
+         EJERCICIO 2: EDAD DEL PERRO EN AÑOS HUMANOS
+    ============================================= -->
+    <article class="card">
+      <div class="card-header">
+        <span class="badge">2</span>
+        <h2>Edad de perro en años humanos</h2>
+      </div>
+      <div class="card-body">
+
+        <!-- Campo: edad del perro en años -->
+        <div class="field">
+          <label for="edadPerro">Edad del perro (años)</label>
+          <input type="number" id="edadPerro" placeholder="Ej. 5" min="0" max="30" />
+        </div>
+
+        <!-- Botón que dispara la conversión -->
+        <button class="btn btn-2" onclick="calcularEdadPerro()">Convertir edad</button>
+
+        <!-- Área de resultado -->
+        <div class="result" id="resultado2"></div>
+
+      </div>
+    </article>
+
+
+    <!-- =============================================
+         EJERCICIO 3: ÍNDICE DE MASA CORPORAL (IMC)
+    ============================================= -->
+    <article class="card">
+      <div class="card-header">
+        <span class="badge">3</span>
+        <h2>Índice de Masa Corporal (IMC)</h2>
+      </div>
+      <div class="card-body">
+
+        <!-- Campo: peso en kilogramos -->
+        <div class="field">
+          <label for="peso">Peso (kg)</label>
+          <input type="number" id="peso" placeholder="Ej. 70" min="1" />
+        </div>
+
+        <!-- Campo: altura en metros -->
+        <div class="field">
+          <label for="altura">Altura (m)</label>
+          <input type="number" id="altura" placeholder="Ej. 1.75" step="0.01" min="0.5" max="2.5" />
+        </div>
+
+        <!-- Botón que dispara el cálculo del IMC -->
+        <button class="btn btn-3" onclick="calcularIMC()">Calcular IMC</button>
+
+        <!-- Área de resultado -->
+        <div class="result" id="resultado3"></div>
+
+        <!-- Tabla de referencia de rangos IMC (siempre visible) -->
+        <table class="imc-table">
+          <thead>
+            <tr>
+              <th>Rango IMC</th>
+              <th>Clasificación</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="pill pill-blue">&lt; 18.5</span></td>
+              <td>Bajo peso</td>
+            </tr>
+            <tr>
+              <td><span class="pill pill-green">18.5 – 24.9</span></td>
+              <td>Peso normal</td>
+            </tr>
+            <tr>
+              <td><span class="pill pill-yellow">25 – 29.9</span></td>
+              <td>Sobrepeso</td>
+            </tr>
+            <tr>
+              <td><span class="pill pill-red">≥ 30</span></td>
+              <td>Obesidad</td>
+            </tr>
+          </tbody>
+        </table>
+
+      </div>
+    </article>
+
+  </main>
+
+  <!-- Script -->
+  <script src="logica.js"></script>
+
+</body>
+</html>
